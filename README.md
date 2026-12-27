@@ -8,12 +8,6 @@ A Claude plugin for finding UK business leads. It connects Claude to [UK Databas
 | `size-a-uk-market` | Compares how many businesses there are across sectors and areas |
 | `enrich-a-uk-list` | Checks a list you already have and shows which phone numbers, emails, websites and other details can be added |
 
-## Install in Claude Code
-
-```
-/plugin install ukdatabases-leads --marketplace Zindaproduction/ukdatabases-leads
-```
-
 ## Try it
 
 - "How many plumbers are there in Manchester, and how much for the list with phone numbers?"
@@ -26,7 +20,7 @@ Counts, prices, samples and list checks need no account. Creating an order and f
 
 ## What this plugin sends and fetches
 
-The plugin contains instructions and one connection. It has no scripts, hooks or background processes, and it stores nothing on your computer.
+The plugin contains instructions and one connection. It runs nothing on your computer and stores nothing there.
 
 It connects to one server, `https://ukdatabases.com/mcp`, and only when Claude uses one of its tools.
 
