@@ -16,7 +16,7 @@ Ask in plain English for UK business leads. The answers come from [UK Databases]
 
 ## Accounts and payment
 
-Counts, prices, samples and list checks need no account. Creating an order and opening your files need a free UK Databases account, and Claude asks you to sign in when that is needed. Payment is by card on ukdatabases.com. Nothing is charged inside Claude.
+Counts, prices, samples, list checks and ordering need no account. To buy, Claude gives you a link to pay by card on ukdatabases.com, and you choose a password there afterwards to open your file. Claude asks you to sign in only when you want to see past orders or fetch files in the chat. Nothing is charged inside Claude.
 
 ## What is shared with UK Databases
 
