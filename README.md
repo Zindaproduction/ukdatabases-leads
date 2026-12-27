@@ -35,6 +35,12 @@ It connects to one server, `https://ukdatabases.com/mcp`, and only when Claude u
 
 Lists sent for checking are used to match your businesses and to show you the result page. See the [privacy notice](https://ukdatabases.com/privacy.php) and [terms](https://ukdatabases.com/terms.php).
 
+## Data sources, legal basis and opt-out
+
+Records come from public registers (including Companies House), businesses' own websites and online listings, and data partners who collected them lawfully. Some records include personal data, such as a director's name or a named work email. Our legal basis is legitimate interests (UK GDPR) for B2B marketing.
+
+Anyone listed can be removed or object by emailing compliance@ukdatabases.com or by using the [removal form](https://ukdatabases.com/privacy.php#opt-out). We suppress them from all future files, normally within 2 working days.
+
 ## Using the data
 
 Telephone numbers are screened against TPS and CTPS before delivery. Every order comes with a 12-month licence for your own marketing. You are responsible for following UK GDPR and PECR when you contact people, including honouring opt-outs.
