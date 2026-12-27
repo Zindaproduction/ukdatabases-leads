@@ -17,9 +17,9 @@ Uses the UK Databases tools: `find_sectors`, `find_areas`, `count_and_price`, `c
 
 ## Ordering
 
-- Only call `create_order` when the user says they want to buy. No account is needed: it returns a payment link. Give the user the link, the price and what happens next: they pay by card on ukdatabases.com, then choose a password there to open their file.
-- State the number of records, the fields and the total before creating the order. The user pays on ukdatabases.com; nothing is charged in the chat.
-- After they say they have paid, call `get_order` and give them the download link.
+- Only call `create_order` when the user says they want to buy. No account is needed. Give the user the payment page it returns, the price and what happens next: they pay by card on the UK Databases website, then choose a password there to open their file.
+- State the number of records, the fields and the total before creating the order. The user pays on the UK Databases website; nothing is charged in the chat.
+- After they say they have paid, call `get_order` and give them their file.
 
 ## Accuracy
 
