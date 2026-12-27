@@ -1,0 +1,14 @@
+{
+  "name": "ukdatabases",
+  "owner": {
+    "name": "UK Databases",
+    "url": "https://ukdatabases.com"
+  },
+  "plugins": [
+    {
+      "name": "ukdatabases-leads",
+      "source": "./",
+      "description": "Find UK business leads: count and price prospect lists by sector and area, size a market, and check which phone numbers, emails and other details can be added to a list you already have."
+    }
+  ]
+}

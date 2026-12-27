@@ -1,0 +1,29 @@
+{
+  "name": "ukdatabases-leads",
+  "displayName": "UK Databases Lead Finder",
+  "version": "1.0.0",
+  "description": "Find UK business leads: count and price prospect lists by sector and area, size a market, and check which phone numbers, emails and other details can be added to a list you already have.",
+  "author": {
+    "name": "UK Databases",
+    "url": "https://ukdatabases.com"
+  },
+  "homepage": "https://ukdatabases.com/claude.php",
+  "license": "MIT",
+  "keywords": [
+    "leads",
+    "prospecting",
+    "b2b",
+    "uk",
+    "sales",
+    "list enrichment"
+  ],
+  "privacyPolicyUrl": "https://ukdatabases.com/privacy.php",
+  "repository": "https://github.com/Zindaproduction/ukdatabases-leads",
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": {
+    "ukdatabases": {
+      "type": "http",
+      "url": "https://ukdatabases.com/mcp"
+    }
+  }
+}
