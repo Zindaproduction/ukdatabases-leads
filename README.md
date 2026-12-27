@@ -16,16 +16,14 @@ A Claude plugin for finding UK business leads. It connects Claude to [UK Databas
 
 ## Accounts and payment
 
-Counts, prices, samples and list checks need no account. Creating an order and fetching files need a free UK Databases account, and Claude asks you to sign in when that is needed. Payment is by card on ukdatabases.com. Nothing is charged inside Claude.
+Counts, prices, samples and list checks need no account. Creating an order and opening your files need a free UK Databases account, and Claude asks you to sign in when that is needed. Payment is by card on ukdatabases.com. Nothing is charged inside Claude.
 
-## What this plugin sends and fetches
+## What is shared with UK Databases
 
-The plugin contains instructions and one connection. It runs nothing on your computer and stores nothing there.
-
-It connects to one server, `https://ukdatabases.com/mcp`, and only when Claude uses one of its tools.
+The plugin is written guidance plus one connection, to UK Databases. The connection is used only when Claude needs a count, a price, a list check or an order. Nothing is saved on your computer.
 
 - **Sent:** the filters you ask for (sectors, areas, company size, fields and number of records). When you ask for a list to be checked, the columns and rows of that list. When you order, the order details.
-- **Fetched:** counts, prices, masked sample records and links. When you are signed in, your own orders and the files you have paid for.
+- **Received:** counts, prices, masked sample records and links. When you are signed in, your own orders and the files you have paid for.
 
 Lists sent for checking are used to match your businesses and to show you the result page. See the [privacy notice](https://ukdatabases.com/privacy.php) and [terms](https://ukdatabases.com/terms.php).
 
